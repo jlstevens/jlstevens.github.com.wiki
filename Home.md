@@ -39,7 +39,7 @@ Just run:
 pelican content/
 ```
 
-####  Pushing to gh-pages
+####  Pushing to ``master`` from the ``source`` branch
 
 This seems useful:
 
