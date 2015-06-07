@@ -39,6 +39,11 @@ Just run:
 pelican content/
 ```
 
+Or in emacs from a content file:
+
+```bash
+cd ..; pelican content/ &> /dev/null
+```
 ####  Pushing to ``master`` from the ``source`` branch
 
 This seems useful:
